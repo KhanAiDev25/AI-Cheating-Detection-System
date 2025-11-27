@@ -1,0 +1,7 @@
+{
+  "name": "AI Cheating Detection System",
+  "description": "An automated proctoring dashboard using AI to detect potential academic dishonesty behaviors like mobile phone usage, multiple people, or suspicious gaze.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
